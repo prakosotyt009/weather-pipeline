@@ -58,7 +58,7 @@ weather-pipeline/
 
 ### 1. Clone repository
 ```bash
-git clone https://github.com/USERNAME/weather-pipeline.git
+git clone https://github.com/prakosotyt009/weather-pipeline.git
 cd weather-pipeline
 ```
 

@@ -205,5 +205,5 @@ CITY_NAME=Jakarta
 ## 👤 Author
 
 
-- LinkedIn: [linkedin.com/in/username](https://www.linkedin.com/in/prakoso-triyanto-a16b67146/)
-- GitHub: [github.com/username](https://github.com/prakosotyt009)
+- LinkedIn: [https://www.linkedin.com/in/prakoso-triyanto-a16b67146/](https://www.linkedin.com/in/prakoso-triyanto-a16b67146/)
+- GitHub: [https://github.com/prakosotyt009](https://github.com/prakosotyt009)
